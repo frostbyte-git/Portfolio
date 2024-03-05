@@ -14,3 +14,5 @@
 /* Expressive display typography with a clear supporting text family. */
 h1{font-weight:800;letter-spacing:-.045em;font-size:clamp(52px,5.5vw,79px);line-height:1.08}
 h2{font-weight:750;letter-spacing:-.04em}
+h1>span:first-of-type{display:inline-block;background:linear-gradient(110deg,#d4f5ac 5%,#a9dab4 55%,#78c8b1);background-clip:text;-webkit-background-clip:text;color:transparent}
+.hero-asterisk{font-family:'Space Grotesk',sans-serif;font-weight:400;right:-70px}
