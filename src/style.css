@@ -19,3 +19,5 @@ h1>span:first-of-type{display:inline-block;background:linear-gradient(110deg,#d4
 .logo,.footer-name,.project-info h3,.experience-row h3,.service>button>span{font-family:'Syne',sans-serif;font-weight:700}
 .project-info h3{font-size:21px;letter-spacing:-.025em}
 .experience-row h3{font-size:23px;letter-spacing:-.03em}
+nav,.button,.header-cta,.text-button{font-weight:600}
+.eyebrow,.section-kicker{font-weight:600;letter-spacing:.15em}
