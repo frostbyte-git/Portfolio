@@ -21,3 +21,5 @@ h1>span:first-of-type{display:inline-block;background:linear-gradient(110deg,#d4
 .experience-row h3{font-size:23px;letter-spacing:-.03em}
 nav,.button,.header-cta,.text-button{font-weight:600}
 .eyebrow,.section-kicker{font-weight:600;letter-spacing:.15em}
+.about-grid .about-lead{font-family:'Syne',sans-serif;font-weight:600;font-size:22px}
+.contact h2{font-weight:800;letter-spacing:-.045em}
