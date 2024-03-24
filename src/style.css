@@ -31,3 +31,5 @@ nav,.button,.header-cta,.text-button{font-weight:600}
 h1,h2,.footer-name,.logo{font-family:'Caveat','Segoe Print','Bradley Hand',cursive;font-weight:700;letter-spacing:-.025em}
 h1{font-size:clamp(64px,7.2vw,98px);line-height:1.02}
 h2{font-size:54px;line-height:1.12}
+.logo{font-size:47px;letter-spacing:-5px}.logo span{font-weight:700}
+.footer-name{font-size:24px}.footer-name span{font-family:'Space Grotesk',sans-serif;font-size:10px;letter-spacing:normal}
