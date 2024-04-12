@@ -36,3 +36,5 @@ h2{font-size:54px;line-height:1.12}
 .contact h2{font-size:94px;line-height:1.02;letter-spacing:-.025em}
 .modal-content h2{font-size:48px}
 .hero-asterisk{font-family:'Space Grotesk',sans-serif;right:-68px}
+@media(max-width:1050px){h1{font-size:78px}h2{font-size:48px}}
+@media(max-width:700px){h1{font-size:clamp(51px,13vw,78px);line-height:1.03}h2{font-size:44px}.contact h2{font-size:clamp(48px,13vw,70px)}.modal-content h2{font-size:42px}.hero-asterisk{font-size:29px;right:-33px}.logo{font-size:40px}}
