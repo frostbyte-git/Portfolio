@@ -38,3 +38,6 @@ h2{font-size:54px;line-height:1.12}
 .hero-asterisk{font-family:'Space Grotesk',sans-serif;right:-68px}
 @media(max-width:1050px){h1{font-size:78px}h2{font-size:48px}}
 @media(max-width:700px){h1{font-size:clamp(51px,13vw,78px);line-height:1.03}h2{font-size:44px}.contact h2{font-size:clamp(48px,13vw,70px)}.modal-content h2{font-size:42px}.hero-asterisk{font-size:29px;right:-33px}.logo{font-size:40px}}
+/* Keep accordion content mounted so both opening and closing can animate. */
+.service-panel{display:grid;grid-template-rows:0fr;opacity:0;visibility:hidden;transition:grid-template-rows .38s cubic-bezier(.22,1,.36,1),opacity .24s ease,visibility 0s linear .38s}
+.service-panel-inner{min-height:0;overflow:hidden}
