@@ -41,3 +41,6 @@ h2{font-size:54px;line-height:1.12}
 /* Keep accordion content mounted so both opening and closing can animate. */
 .service-panel{display:grid;grid-template-rows:0fr;opacity:0;visibility:hidden;transition:grid-template-rows .38s cubic-bezier(.22,1,.36,1),opacity .24s ease,visibility 0s linear .38s}
 .service-panel-inner{min-height:0;overflow:hidden}
+.service-panel .service-content{transform:translateY(-8px);transition:transform .38s cubic-bezier(.22,1,.36,1)}
+.service.expanded .service-panel{grid-template-rows:1fr;opacity:1;visibility:visible;transition:grid-template-rows .38s cubic-bezier(.22,1,.36,1),opacity .28s ease .06s,visibility 0s}
+.service.expanded .service-content{transform:translateY(0)}
