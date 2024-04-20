@@ -44,3 +44,5 @@ h2{font-size:54px;line-height:1.12}
 .service-panel .service-content{transform:translateY(-8px);transition:transform .38s cubic-bezier(.22,1,.36,1)}
 .service.expanded .service-panel{grid-template-rows:1fr;opacity:1;visibility:visible;transition:grid-template-rows .38s cubic-bezier(.22,1,.36,1),opacity .28s ease .06s,visibility 0s}
 .service.expanded .service-content{transform:translateY(0)}
+.service>button{transition:color .2s ease}.service>button:hover{color:var(--mint)}
+@media(prefers-reduced-motion:reduce){.service-panel,.service-panel .service-content,.service>button{transition:none!important}}
